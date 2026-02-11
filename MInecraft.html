@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Survival Realm</title>
+
+<!-- Minecraft Pixel Font -->
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+    margin: 0;
+    font-family: 'Press Start 2P', cursive;
+    background: linear-gradient(#3a3a3a, #1b1b1b);
+    color: white;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background: linear-gradient(#3CB043, #2a7a30);
+    padding: 30px;
+    border-bottom: 5px solid #1e5c22;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+/* Navigation */
+nav {
+    background: #111;
+    padding: 15px;
+}
+
+nav a {
+    color: #2ecc71;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 12px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Sections */
+.section {
+    padding: 50px 20px;
+}
+
+h2 {
+    color: #2ecc71;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.button {
+    background: #2ecc71;
+    border: 3px solid #1e5c22;
+    padding: 12px 20px;
+    font-size: 10px;
+    cursor: pointer;
+    color: white;
+}
+
+.button:hover {
+    background: #27ae60;
+}
+
+/* Leaderboard */
+.leaderboard {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.card {
+    background: #222;
+    padding: 20px;
+    border: 3px solid #2ecc71;
+}
+
+.card h3 {
+    font-size: 12px;
+    margin-bottom: 15px;
+    color: #f1c40f;
+}
+
+.stat {
+    font-size: 10px;
+    margin: 8px 0;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    padding: 20px;
+    font-size: 10px;
+}
+
+@media(max-width: 768px) {
+    .leaderboard {
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🔥 SURVIVAL REALM 🔥</h1>
+    <p>Hardcore Minecraft Survival</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#leaderboard">Leaderboard</a>
+    <a href="#join">Join</a>
+</nav>
+
+<section class="section" id="rules">
+    <h2>📜 Realm Rules 📜</h2>
+    <p>1. No griefing or stealing</p>
+    <p>2. No hacking, x-ray, or cheats</p>
+    <p>3. Be respectful to all players</p>
+    <p>4. PvP only in allowed areas</p>
+    <p>5. No lag machines</p>
+    <p>6. Have fun and survive!</p
+</section>
+
+<section class="section" id="leaderboard">
+    <h2>🏆 Leaderboard 🏆</h2>
+
+    <div class="leaderboard">
+
+        <div class="card">
+            <h3>⚔ Most Kills</h3>
+            <div class="stat">1. Steve - 120 Kills</div>
+            <div class="stat">2. Alex - 98 Kills</div>
+            <div class="stat">3. Shadow - 75 Kills</div>
+        </div>
+
+        <div class="card">
+            <h3>💎 Richest Player</h3>
+            <div class="stat">Silver: MinerMike - 1,200</div>
+            <div class="stat">Gold: GoldKing - 850</div>
+            <div class="stat">Diamonds: DiamondLord - 420</div>
+        </div>
+
+        <div class="card">
+            <h3>🛡 Most Days Survived</h3>
+            <div class="stat">1. HardcoreMax - 342 Days</div>
+            <div class="stat">2. IronWill - 290 Days</div>
+            <div class="stat">3. SurvivorX - 201 Days</div>
+        </div>
+
+        <div class="card">
+            <h3>📊 Realm Stats</h3>
+            <div class="stat">Active Players: 8</div>
+            <div class="stat">World Age: 0 Days</div>
+            <div class="stat">Difficulty: Hard</div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="join">
+    <h2>Join The Realm</h2>
+    <p>Server IP:</p>
+    <h3 id="serverIP">play.yourrealm.com</h3>
+    <button class="button" onclick="copyIP()">Copy IP</button>
+</section>
+
+<footer>
+    <p>© 2026 Survival Realm | Not affiliated with Mojang</p>
+</footer>
+
+<script>
+function copyIP() {
+    var ip = document.getElementById("serverIP").innerText;
+    navigator.clipboard.writeText(ip);
+    alert("Server IP copied!");
+}
+</script>
+
+</body>
+</html>
